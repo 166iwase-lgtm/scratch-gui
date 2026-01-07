@@ -46,6 +46,12 @@ import gdxforInsetIconURL from './gdxfor/gdxfor-small.svg';
 import gdxforConnectionIconURL from './gdxfor/gdxfor-illustration.svg';
 import gdxforConnectionSmallIconURL from './gdxfor/gdxfor-small.svg';
 
+import meshImage from './mesh/mesh.png';
+import ledButtonImage from './led/led-small.png';
+import brightnessButtonImage from './brightness/brightness-small.png';
+import motionButtonImage from './motion/motion-small.png';
+import gpioButtonImage from './gpio/gpio-small.png';
+
 export default [
     {
         name: (
@@ -318,4 +324,86 @@ export default [
         ),
         helpLink: 'https://scratch.mit.edu/vernier'
     }
+,
+    {
+        name: 'MESH_LED',
+        extensionId: 'mesh_led',
+        collaborator: 'Me',
+        iconURL: meshImage,
+        insetIconURL: ledButtonImage,
+        description: (
+            <FormattedMessage
+                defaultMessage="いろいろな色に光ります"
+                description="my block"
+                id="gui.extension.meshled.description"
+            />
+        ),
+        featured: true,
+        disabled: false,
+        internetConnectionRequired: true,
+        bluetoothRequired: false,
+        helpLink: 'https://scratch.mit.edu/wedo'
+    }
+
+ ,
+    {
+        name: 'MESH_BRIGHTNESS',
+        extensionId: 'mesh_brightness',
+        collaborator: 'Me',
+        iconURL: meshImage,
+        insetIconURL: brightnessButtonImage,
+        description: (
+            <FormattedMessage
+                defaultMessage="明るさを測定します"
+                description="my block"
+                id="gui.extension.mesh_brightness.description"
+            />
+        ),
+        featured: true,
+        disabled: false,
+        internetConnectionRequired: true,
+        bluetoothRequired: false,
+        helpLink: 'https://scratch.mit.edu/wedo'
+    }
+,
+    {
+        name: 'MESH_MOTION_SENSOR',
+        extensionId: 'mesh_motion_sensor',
+        collaborator: 'Me',
+        iconURL: meshImage,
+        insetIconURL: motionButtonImage,
+        description: (
+            <FormattedMessage
+                defaultMessage="人の動きを感知します"
+                description="my block"
+                id="gui.extension.mesh_motion_sensor.description"
+            />
+        ),
+        featured: true,
+        disabled: false,
+        internetConnectionRequired: true,
+        bluetoothRequired: false,
+        helpLink: 'https://scratch.mit.edu/wedo'
+    }
+,
+    {
+        name: 'MESH_GPIO',
+        extensionId: 'mesh_gpio',
+        collaborator: 'Me',
+        iconURL: meshImage,
+        insetIconURL: gpioButtonImage,
+        description: (
+            <FormattedMessage
+                defaultMessage="電子工作の無線化や、できることを拡張します"
+                description="my block"
+                id="gui.extension.mesh_gpio.description"
+            />
+        ),
+        featured: true,
+        disabled: false,
+        internetConnectionRequired: true,
+        bluetoothRequired: false,
+        helpLink: 'https://scratch.mit.edu/wedo'
+    }
+
 ];
